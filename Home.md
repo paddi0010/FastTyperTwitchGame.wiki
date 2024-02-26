@@ -10,6 +10,6 @@ Welcome to the FastTyperTwitchChat wiki!
 
 ## EN
 
-[How to Start](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/How-to-start)
+[How to Start](https://github.com/paddi0010/FastTyperTwitchGame/wiki/How-to-start)
 
 [Customize](https://github.com/paddi0010/FastTyperTwitchGame/wiki/Customize)
