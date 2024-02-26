@@ -7,8 +7,6 @@ Welcome to the FastTyperTwitchChat wiki!
 
 [Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen)
 
-[Updaten DE](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Updaten)
-
 
 ## EN
 
