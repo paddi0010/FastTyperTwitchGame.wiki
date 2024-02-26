@@ -1,0 +1,17 @@
+Welcome to the FastTyperTwitchChat wiki!
+
+**Here you can search for Information about the FastTyperGame Script for your Twitch Chat**
+
+## DE
+[Wie man anfängt](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Wie-man-anf%C3%A4ngt)
+
+[Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen)
+
+[Updaten DE](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Updaten)
+
+
+## EN
+
+[How to Start](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/How-to-start)
+
+[Customize](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Customize)
